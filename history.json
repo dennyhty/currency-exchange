@@ -1793,6 +1793,41 @@
     "vndToUsd": 26340,
     "updatedAt": 1796026911420
    }
+  },
+  {
+   "date": "2026-12-03",
+   "at": 1796269509023,
+   "esun": {
+    "bankBuy": 32.92,
+    "bankSell": 33.02
+   },
+   "bitopro": {
+    "ask": 33.019,
+    "bid": 33.015,
+    "otcBuy": 33.15208,
+    "otcSell": 32.880948
+   },
+   "max": {
+    "ask": 33.022,
+    "bid": 33.021
+   },
+   "binance": {
+    "VND": {
+     "buy": 26250,
+     "sell": 26480
+    },
+    "CNY": {
+     "buy": 6.6,
+     "sell": 6.62
+    }
+   },
+   "gola": {
+    "twdToVnd": 777,
+    "vndToTwd": 806,
+    "usdToVnd": 26100,
+    "vndToUsd": 26340,
+    "updatedAt": 1796264204882
+   }
   }
  ]
 }
