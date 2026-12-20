@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T03:44:28.685Z",
+  "fetchedAt": "2026-12-20T03:44:44.261Z",
   "response": {
     "snapshot": {
       "rates": {
@@ -79,9 +79,9 @@
       "source": "vietcombank",
       "source_url": "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx",
       "note": null,
-      "updated_at": "2026-12-19T03:00:39.453908+00:00",
+      "updated_at": "2026-12-20T03:00:38.83817+00:00",
       "hung_long_updated_at": "2026-12-17T02:12:05.715638+00:00",
-      "bank_updated_at": "2026-12-19T03:00:39.453908+00:00",
+      "bank_updated_at": "2026-12-20T03:00:38.83817+00:00",
       "updated_by_name": "cron_vietcombank"
     },
     "shops": [
