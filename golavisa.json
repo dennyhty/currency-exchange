@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T03:44:16.408Z",
+  "fetchedAt": "2026-12-30T03:45:01.889Z",
   "response": {
     "snapshot": {
       "rates": {
@@ -16,72 +16,72 @@
       },
       "bank_rates": {
         "AUD": {
-          "sell": 17190,
-          "buy_cash": 16490,
-          "buy_transfer": 16657
+          "sell": 17180,
+          "buy_cash": 16480,
+          "buy_transfer": 16647
         },
         "CAD": {
-          "sell": 18406,
-          "buy_cash": 17656,
-          "buy_transfer": 17834
+          "sell": 18340,
+          "buy_cash": 17593,
+          "buy_transfer": 17770
         },
         "CNY": {
-          "sell": 3950,
-          "buy_cash": 3789,
-          "buy_transfer": 3828
+          "sell": 3966,
+          "buy_cash": 3805,
+          "buy_transfer": 3843
         },
         "EUR": {
-          "sell": 28446,
-          "buy_cash": 27021,
-          "buy_transfer": 27294
+          "sell": 28354,
+          "buy_cash": 26933,
+          "buy_transfer": 27206
         },
         "GBP": {
-          "sell": 33724,
-          "buy_cash": 32350,
-          "buy_transfer": 32677
+          "sell": 33628,
+          "buy_cash": 32258,
+          "buy_transfer": 32584
         },
         "HKD": {
-          "sell": 3378,
-          "buy_cash": 3221,
-          "buy_transfer": 3253
+          "sell": 3382,
+          "buy_cash": 3225,
+          "buy_transfer": 3258
         },
         "JPY": {
-          "sell": 164,
+          "sell": 165,
           "buy_cash": 154,
-          "buy_transfer": 155
+          "buy_transfer": 156
         },
         "KRW": {
-          "sell": 20.28,
-          "buy_cash": 16.82,
-          "buy_transfer": 18.69
+          "sell": 20.3,
+          "buy_cash": 16.84,
+          "buy_transfer": 18.71
         },
         "MYR": {
-          "sell": 6306,
-          "buy_cash": 6171,
-          "buy_transfer": 6171
+          "sell": 6337,
+          "buy_cash": 6202,
+          "buy_transfer": 6202
         },
         "SGD": {
-          "sell": 20316,
-          "buy_cash": 19449,
-          "buy_transfer": 19646
+          "sell": 20342,
+          "buy_cash": 19475,
+          "buy_transfer": 19671
         },
         "THB": {
-          "sell": 780,
-          "buy_cash": 674,
-          "buy_transfer": 748
+          "sell": 783,
+          "buy_cash": 676,
+          "buy_transfer": 751
         },
         "USD": {
-          "sell": 26170,
-          "buy_cash": 25760,
-          "buy_transfer": 25790
+          "sell": 26210,
+          "buy_cash": 25800,
+          "buy_transfer": 25830
         }
       },
       "source": "vietcombank",
       "source_url": "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx",
       "note": null,
-      "updated_at": "2026-12-29T03:00:40.775768+00:00",
+      "updated_at": "2026-12-30T03:00:43.993698+00:00",
       "hung_long_updated_at": "2026-12-28T02:22:27.144187+00:00",
-      "bank_updated_at": "2026-12-29T03:00:40.775768+00:00",
+      "bank_updated_at": "2026-12-30T03:00:43.993698+00:00",
       "updated_by_name": "cron_vietcombank"
     },
     "shops": [
