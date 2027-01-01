@@ -2800,25 +2800,25 @@
   },
   {
    "date": "2027-01-01",
-   "at": 1798746960922,
+   "at": 1798775079766,
    "esun": {
     "bankBuy": 33.03,
     "bankSell": 33.13
    },
    "bitopro": {
-    "ask": 33.131,
-    "bid": 33.125,
-    "otcBuy": 33.264528,
-    "otcSell": 32.968596
+    "ask": 33.155,
+    "bid": 33.154,
+    "otcBuy": 33.29264,
+    "otcSell": 32.98752
    },
    "max": {
-    "ask": 33.135,
-    "bid": 33.134
+    "ask": 33.136,
+    "bid": 33.135
    },
    "binance": {
     "VND": {
      "buy": 25999,
-     "sell": 26270
+     "sell": 26301
     },
     "CNY": {
      "buy": 6.61,
@@ -2826,11 +2826,11 @@
     }
    },
    "gola": {
-    "twdToVnd": 769,
+    "twdToVnd": 767,
     "vndToTwd": 796,
-    "usdToVnd": 26010,
+    "usdToVnd": 26040,
     "vndToUsd": 26400,
-    "updatedAt": 1798424547144
+    "updatedAt": 1798691283644
    }
   }
  ]
